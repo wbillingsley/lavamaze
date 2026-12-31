@@ -3,7 +3,7 @@ package lavasite
 import com.wbillingsley.veautiful.html.{<, ^}
 
 def intro = <.div(
-  markdown.Fixed(
+  markdown.div(
    s"""
     |# Welcome to the Lava Maze
     |

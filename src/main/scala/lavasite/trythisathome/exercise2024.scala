@@ -17,23 +17,16 @@ import canvasland.LineTurtle
 import canvasland.RescueLine
 import lavasite.lavadeck.LineBotDeck.applyStandardInaccuracy
 
-// For circuits
-import circuitsup.Common
-import circuitsup.booleanlogic.BooleanTopic.{nextButton, onCompletionUpdate}
-import circuitsup.templates.ExerciseStage
 import com.wbillingsley.veautiful.DiffNode
 import com.wbillingsley.veautiful.html.<
 import com.wbillingsley.veautiful.doctacular.Challenge
 import com.wbillingsley.veautiful.doctacular.Challenge.{Complete, Open}
-import com.wbillingsley.wren.Orientation.East
-import com.wbillingsley.wren.Wire._
-import com.wbillingsley.wren._
 import org.scalajs.dom.{Element, Node}
 
 
 val levels2024 = Seq( 
 
-    Challenge.Level("How do machines learn?", Seq(
+    Challenge.Level("How do machines learn?")(Seq(
         VNodeStage.hero(<.div(^.style := "padding: 5em;",
             <.h1(^.style := "font-family: 'Bungee Spice'; font-size: 96px;", "Do Try This at Home*"),
             <.p(^.style := "font-size: 60px;", "A coding and computing workshop"),
@@ -132,7 +125,7 @@ val levels2024 = Seq(
 
     )),
 
-    Challenge.Level("How do machines remember?", Seq(
+    Challenge.Level("How do machines remember?")(Seq(
 
         VNodeStage.twoColumn("")(
         left = () => <.div(
@@ -184,7 +177,7 @@ val levels2024 = Seq(
 
     )),
 
-    Challenge.Level("How do machines create CHAOS?", Seq(
+    Challenge.Level("How do machines create CHAOS?")(Seq(
 
         VNodeStage.twoColumn("")(
         left = () => <.div(

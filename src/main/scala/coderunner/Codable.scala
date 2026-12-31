@@ -1,6 +1,6 @@
 package coderunner
 
-import com.wbillingsley.veautiful.html.{VHtmlElement, VDomNode, VHtmlContent, VHtmlComponent, <, ^}
+import com.wbillingsley.veautiful.html.{VHtmlElement, VDomNode, VHtmlContent, DHtmlComponent, <, ^}
 import org.scalajs.dom
 
 import scala.scalajs.js
@@ -74,7 +74,7 @@ object Codable {
 
 }
 
-case class StructureVis() extends VHtmlComponent with Codable {
+case class StructureVis() extends DHtmlComponent with Codable {
 
   def vnode = this
 

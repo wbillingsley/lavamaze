@@ -118,7 +118,7 @@ case class LineTurtle(initialPos:(Double, Double))(config: LineTurtle => Unit) e
           val imageData = ctx.getImageData(x - radius, y - radius, 1 + 2 * radius, 1 + 2 * radius).data
           //println(imageData.length)
           val measurements = for {
-            i <- imageData.indices by 4
+            i <- 0 until imageData.length by 4
           } yield {
             val r = imageData(i)
             val g = imageData(i + 1)

@@ -2,10 +2,10 @@ package coderunner
 
 import coderunner.ButtonDrawer.BDContent
 import com.wbillingsley.veautiful.DiffNode
-import com.wbillingsley.veautiful.html.{<, VHtmlComponent, VHtmlElement, VHtmlContent, ^}
+import com.wbillingsley.veautiful.html.{<, DHtmlComponent, VHtmlElement, VHtmlContent, ^}
 import org.scalajs.dom.{Element, Node}
 
-case class ButtonDrawer(contents:BDContent*) extends VHtmlComponent {
+case class ButtonDrawer(contents:BDContent*) extends DHtmlComponent {
   override protected def render = {
     <.div(^.cls := "button-drawer",
       contents map {

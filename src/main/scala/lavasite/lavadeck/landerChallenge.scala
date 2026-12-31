@@ -43,7 +43,7 @@ object LanderChallenge {
   }
 
   val levels = Seq(
-    Level("Lunar lander", Seq(
+    Level("Lunar lander")(Seq(
       LanderStage(
         """## Introducing our lunar lander
           |

@@ -1,7 +1,7 @@
 package coderunner
 
 import com.wbillingsley.veautiful.DiffNode
-import com.wbillingsley.veautiful.html.{<, VHtmlComponent, VHtmlElement, ^}
+import com.wbillingsley.veautiful.html.{<, DHtmlComponent, VHtmlElement, ^}
 import org.scalajs.dom.{Element, Node, html}
 
 import scala.scalajs.js
@@ -9,7 +9,7 @@ import scala.scalajs.js
 /**
  * A simple text area that can be programmatically written to.
  */
-class OnScreenConsole extends VHtmlComponent {
+class OnScreenConsole extends DHtmlComponent {
 
   private var _text:String =
     """You can print to this text area using println("Hello").

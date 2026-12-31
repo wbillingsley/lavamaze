@@ -2,7 +2,7 @@ package coderunner
 
 
 import com.wbillingsley.veautiful.DiffNode
-import com.wbillingsley.veautiful.html.{<, VHtmlComponent, VHtmlElement, ^}
+import com.wbillingsley.veautiful.html.{<, DHtmlComponent, VHtmlElement, ^}
 import org.scalajs.dom.{Element, Node, html}
 
 import scala.collection.mutable
@@ -11,7 +11,7 @@ import scala.scalajs.js
 /**
  * A simple text area that can be programmatically written to.
  */
-class OnScreenHtmlConsole(height: Int) extends VHtmlComponent {
+class OnScreenHtmlConsole(height: Int) extends DHtmlComponent {
 
   private val logEntries:mutable.Buffer[OnScreenHtmlConsole.LogEntry] = mutable.Buffer(
     OnScreenHtmlConsole.StyledEntry(
