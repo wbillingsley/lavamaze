@@ -1,6 +1,9 @@
 # JitPack publishes this for other sites to use, as com.github.wbillingsley:lavamaze
+#
+# JitPack's own sbt launcher is too old for sbt 2, so get one that isn't. It only needs to be recent enough: the
+# version of sbt to use still comes from project/build.properties.
 jdk:
   - openjdk17
 install:
-  # From sbt 2, sbt is a thin client by default, and on JitPack it can't connect to its server. --server runs sbt directly.
-  - sbt --server -Dsbt.log.noformat=true publishM2
+  - curl -fsSLo /tmp/sbt-launch.jar https://repo1.maven.org/maven2/org/scala-sbt/sbt-launch/2.1.2/sbt-launch-2.1.2.jar
+  - java -Xmx2g -Dsbt.log.noformat=true -jar /tmp/sbt-launch.jar publishM2
