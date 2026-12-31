@@ -1,6 +1,6 @@
 package canvasland
 import coderunner.Codable
-import com.wbillingsley.veautiful.html.{VHtmlComponent, VHtmlElement}
+import com.wbillingsley.veautiful.html.{DHtmlComponent, VHtmlElement}
 import org.scalajs.dom
 import org.scalajs.dom.{CanvasRenderingContext2D, Node}
 

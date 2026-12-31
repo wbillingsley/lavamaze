@@ -5,7 +5,7 @@ import coderunner.LoggingPrefabCodable
 import lavamaze.Maze
 
 def snobot = <.div(
-    markdown.Fixed(
+    markdown.div(
         """|# Snobot and the Lava Maze
            |
            |The Lava Maze is a grid-based game with a 1980s feel to it.

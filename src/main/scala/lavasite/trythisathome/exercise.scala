@@ -122,7 +122,7 @@ case class HappyGame() extends DHtmlComponent {
 
 
 
-val intro = Challenge.Level("Do Try This at Home - Intro", Seq(
+val intro = Challenge.Level("Do Try This at Home - Intro")(Seq(
     VNodeStage.hero(<.div(^.style := "padding: 5em;",
         <.h1(^.style := "font-family: 'Bungee Spice'; font-size: 96px;", "Do Try This at Home*"),
         <.p(^.style := "font-size: 60px;", "A coding and computing workshop"),
@@ -208,7 +208,7 @@ val intro = Challenge.Level("Do Try This at Home - Intro", Seq(
 ))
 
 
-val snobot = Challenge.Level("Snobot and the Lava Maze", Seq(
+val snobot = Challenge.Level("Snobot and the Lava Maze")(Seq(
     VNodeStage.twoColumn("")(
         () => <.h2(^.style := "font-family: 'Bungee Spice'; font-size: 60px;", "Escape the Lava Maze"),
         () => VNodeStage.card(PrefabCodable(
@@ -355,7 +355,7 @@ val snobot = Challenge.Level("Snobot and the Lava Maze", Seq(
 ))
 
 
-val algs = Challenge.Level("Algorithms", Seq(
+val algs = Challenge.Level("Algorithms")(Seq(
     StageCardsOfDoom,
 
     VNodeStage.twoColumn("Jelly flood!")(() => markdown.div(
@@ -428,7 +428,7 @@ val algs = Challenge.Level("Algorithms", Seq(
     ))
 
 
-val sensors = Challenge.Level("Sensors and Feedback", Seq(
+val sensors = Challenge.Level("Sensors and Feedback")(Seq(
 
    VNodeStage.twoColumn("")(
       left = () => <.div(
@@ -620,7 +620,7 @@ val moon =
     import LanderChallenge.* 
     import canvasland.LunarLanderSim
 
-    Challenge.Level("Landing on the Moon", Seq(
+    Challenge.Level("Landing on the Moon")(Seq(
 
         TextBelowLanderStage(<.div(
                 <.pre(^.style := "display: inline-block; overflow: auto; max-height: 300px;", 
@@ -818,7 +818,7 @@ val moon =
     ))
 
 
-val sonic = Challenge.Level("Sonic Pi", Seq(
+val sonic = Challenge.Level("Sonic Pi")(Seq(
 
    VNodeStage.twoColumn("")(
       left = () => <.div(

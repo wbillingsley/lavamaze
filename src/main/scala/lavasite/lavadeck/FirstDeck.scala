@@ -3,7 +3,7 @@ package lavasite.lavadeck
 import canvasland.{CanvasLand, Turtle}
 import coderunner.{JSCodable, LoggingPrefabCodable}
 import com.wbillingsley.veautiful.DiffNode
-import com.wbillingsley.veautiful.html.{<, VHtmlComponent, ^}
+import com.wbillingsley.veautiful.html.{<, DHtmlComponent, ^}
 import com.wbillingsley.veautiful.doctacular.{Challenge, DeckBuilder}
 import lavamaze.{BlobGuard, Boulder, Dogbot, Gate, GridMob, Maze, Mob, Overlay, Snobot}
 import lavasite.Common
@@ -90,7 +90,7 @@ object FirstDeck {
         <.span()
     }
 
-    object StateItems extends VHtmlComponent {
+    object StateItems extends DHtmlComponent {
       override def render = <.div(
         for { m <- maze.allMobs } yield stateCard(m)
       )

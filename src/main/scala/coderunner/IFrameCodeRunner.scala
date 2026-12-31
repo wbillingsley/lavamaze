@@ -2,7 +2,7 @@ package coderunner
 
 import coderunner.CodeRunner.RemoteParty
 import com.wbillingsley.veautiful.DiffNode
-import com.wbillingsley.veautiful.html.{<, VHtmlComponent, VHtmlElement, ^}
+import com.wbillingsley.veautiful.html.{<, DHtmlComponent, VHtmlElement, ^}
 import org.scalajs.dom
 import org.scalajs.dom.{Element, MessageEvent, Node, html}
 
@@ -73,7 +73,7 @@ class IFrameCodeRunner(
   awaitifyRpcs:Boolean = false
 )(
   runningGraphic: => VHtmlElement, terminatedGraphic: => VHtmlElement,
-) extends CodeRunner(rpcs, bindings, awaitifyRpcs) with VHtmlComponent {
+) extends CodeRunner(rpcs, bindings, awaitifyRpcs) with DHtmlComponent {
 
   case class CodeRunnerFrame() extends VHtmlElement {
     var domNode: Option[html.IFrame] = None

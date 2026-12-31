@@ -203,7 +203,7 @@ object SnobotChallenge {
   }
 
   val levels = Seq(
-    Level(name = "Game of Life", stages = Seq(
+    Level("Game of Life")(Seq(
       VNodeStage.twoColumn("Complexity from simplicity")(() => markdown.div(
         s"""
            |Before we start coding, I'd like to give you the idea that coding can use simple rules to create very complex stuff.
@@ -407,7 +407,7 @@ object SnobotChallenge {
 
     )),
 
-    Level(name = "Lava Maze - intro", stages = Seq(
+    Level("Lava Maze - intro")(Seq(
       VNodeStage.twoColumn("Welcome to the Lava Maze")(() => markdown.div(
         s"""
            |Our first little game environment is about learning to code in JS. In each level, we're trying to get Snobot to the teleport.
@@ -542,7 +542,7 @@ object SnobotChallenge {
       ),
     )),
 
-    Level(name = "Algorithms", stages = Seq(
+    Level("Algorithms")(Seq(
       VNodeStage.twoColumn("Algorithms for a changing world...")(() => markdown.div(
         s"""
            |An *algorithm* is a set of rules that can be used to solve a problem.
@@ -782,7 +782,7 @@ object SnobotChallenge {
 
     )),
 
-    Level(name = "Flood-fill pathfinding", stages = Seq(
+    Level("Flood-fill pathfinding")(Seq(
       VNodeStage.twoColumn("We've reached a dead end...")(() => markdown.div(
         s"""
            |Unfortunately, our simple homing algorithm doesn't cope very well with dead ends. It happily plunges down
@@ -928,7 +928,7 @@ object SnobotChallenge {
 
     )),
 
-    Level(name = "A couple of puzzles", stages = Seq(
+    Level("A couple of puzzles")(Seq(
 
       {
         var parity = false

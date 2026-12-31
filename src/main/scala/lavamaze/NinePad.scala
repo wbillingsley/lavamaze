@@ -1,7 +1,7 @@
 package lavamaze
 
 import com.wbillingsley.veautiful.DiffNode
-import com.wbillingsley.veautiful.html.{<, VHtmlComponent, ^}
+import com.wbillingsley.veautiful.html.{<, DHtmlComponent, ^}
 import org.scalajs.dom.{Element, Node}
 
 /**
@@ -17,7 +17,7 @@ case class NinePad(name:String = "pad")(
   bl: Option[(String, () => Unit)] = None,
   bm: Option[(String, () => Unit)] = None,
   br: Option[(String, () => Unit)] = None
-) extends VHtmlComponent {
+) extends DHtmlComponent {
 
   def button(o:Option[(String, () => Unit)]) = o match {
     case Some((label, f)) => <.button(^.cls := "btn", label, ^.onClick --> f())
