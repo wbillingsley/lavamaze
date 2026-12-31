@@ -1,0 +1,6 @@
+# JitPack publishes this for other sites to use, as com.github.wbillingsley:lavamaze
+jdk:
+  - openjdk17
+install:
+  # From sbt 2, sbt is a thin client by default, and on JitPack it can't connect to its server. --server runs sbt directly.
+  - sbt --server -Dsbt.log.noformat=true publishM2
